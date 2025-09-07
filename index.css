@@ -3,15 +3,228 @@ body {
 }
 
 .garden {
+  display: grid;
+  /*grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(3, 100px);*/
   border: 2px solid maroon;
   padding: 2px;
   gap: 2px;
+  gap: 1rem;
+  margin: 1rem auto;
+  border: 2px solid black;
 }
 
 .garden p {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid greenyellow;
   margin: 0;
   border-radius: 5px;
   padding: 0.25rem;
   background-color: wheat;
   text-align: center;
+}
+
+/* how to put the peas on top for level 2 */
+
+#level-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* two columns */
+  grid-template-rows: auto auto; /* two rows */
+  gap: 1rem;
+  margin: 1rem auto;
+  border: 2px solid #ccc;
+  padding: 1rem;
+}
+
+/* Peas spans across the full top row */
+#level-2 .peas {
+  grid-column: 1 / -1; /* span across both columns */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2.5rem;
+}
+
+/* Style the other veggies */
+#level-2 p:not(.peas) {
+  border-radius: 6px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+}
+
+/* LEVEL 3  PEAS AND ONION ON TOP BUT ONION OCCUPIES 60 PERCENT*/
+
+#level-3 {
+  display: grid;
+  gap: 1rem;
+}
+
+/* Row wrapper grids */
+.row {
+  display: grid;
+  gap: 1rem;
+}
+
+/* Top row: 40/60 */
+.row-top {
+  grid-template-columns: 2fr 3fr; /* 40% peas, 60% onions */
+}
+
+/* Middle row: 60/40 */
+.row-middle {
+  grid-template-columns: 3fr 2fr; /* 60% tomatoes, 40% lettuce */
+}
+
+/* Bottom row: full width */
+.row-bottom {
+  grid-template-columns: 1fr;
+}
+
+/* LEVEL 4 GRID */
+
+#level-4 {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  grid-template-rows: auto auto;
+}
+
+/* PEAS TO THE TOP LEFT*/
+#level-4 .peas {
+  grid-column: 1;
+  grid-row: 1;
+}
+/* ONIONS TO THE MIDDLE*/
+#level-4 .onions {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+}
+/* CARROTS TO THE RIGHT */
+
+#level-4 .carrots {
+  grid-column: 3;
+  grid-row: 1 / span 2;
+}
+
+/* CREATE A MINI GRID FOR LETTUCE AND TOMATOES */
+#level-4 .bottom-col1-4 {
+  grid-column: 1;
+  grid-row: 2;
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* equally split inside */
+}
+
+/* LEVEL 5 GRID WITH ADDED BLANK DIVS*/
+
+#level-5 {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(3, auto);
+}
+/* HAVE CARROT SPAN 3 ROWS */
+#level-5 .carrots {
+  grid-column: 1;
+  grid-row: 1 / span 3;
+}
+
+/* first blank column */
+
+#level-5 .blank-1 {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+}
+
+/* onions */
+
+#level-5 .onions {
+  grid-column: 3;
+  grid-row: 1 / span 2;
+}
+
+/* second blank row*/
+#level-5 .blank-2 {
+  grid-column: 4;
+  grid-row: 1;
+}
+
+/* add letuce in col 5 row 1*/
+#level-5 .lettuce {
+  grid-column: 5;
+  grid-row: 1;
+}
+
+/* peas in row 2 cover col 4 and 5*/
+#level-5 .peas {
+  grid-column: 4 / span 2;
+  grid-row: 2;
+}
+
+#level-5 .tomatoes {
+  grid-column: 2 / span 3;
+  grid-row: 3;
+}
+/* * 
+I ignored blank 3 because by default the
+ last row ( row 3 col 5 was left blank by default 
+* */
+
+/* LEVEL 6 IS 3 ROWS 2 COLUMNS */
+
+#level-6 {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  grid-template-rows: repeat(3, auto);
+}
+
+/* Make peas span the top column*/
+
+#level-6 .carrots {
+  grid-column: 1 / -1;
+  grid-row: 1;
+}
+
+/* Row 2:1,2,3 */
+#level-6 .onions {
+  grid-column: 1;
+  grid-row: 2;
+}
+#level-6 .peas {
+  grid-column: 2;
+  grid-row: 2;
+}
+#level-6 .tomatoes {
+  grid-column: 3;
+  grid-row: 2;
+}
+
+/* Lettuce bottom row spans all columns */
+#level-6 .lettuce {
+  grid-column: 1 / -1;
+  grid-row: 3;
+}
+
+/* LEVEL 7 */
+
+#level-7 {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(5ch, 1fr));
+}
+
+/*LEVEL 8  USE OF REPEAT AND AUTO FILL*/
+
+#level-8 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15ch, 1fr));
+  grid-auto-rows: 5ch;
+}
+
+/*LEVEL 9 */
+
+#level-9 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(5rem, 1fr));
+  grid-auto-rows: 5rem;
 }

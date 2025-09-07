@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <title>Garden</title>
@@ -26,32 +26,52 @@
       <p class="lettuce">🥬</p>
       <p class="carrots">🥕</p>
     </section>
-
     <h2>Level 3</h2>
     <section id="level-3" class="garden">
-      <p class="peas">🫛</p>
-      <p class="onions">🧅</p>
-      <p class="tomatoes">🍅</p>
-      <p class="lettuce">🥬</p>
-      <p class="carrots">🥕</p>
+      <!-- Top row 40/60 -->
+      <div class="row row-top">
+        <div><p class="peas">🫛</p></div>
+        <div><p class="onions">🧅</p></div>
+      </div>
+
+      <!-- Second row 60/40 -->
+      <div class="row row-middle">
+        <div><p class="tomatoes">🍅</p></div>
+        <div><p class="lettuce">🥬</p></div>
+      </div>
+
+      <!-- Third row full width -->
+      <div class="row row-bottom">
+        <p class="carrots">🥕</p>
+      </div>
     </section>
 
     <h2>Level 4</h2>
     <section id="level-4" class="garden">
+      <!-- Top row -->
       <p class="peas">🫛</p>
       <p class="onions">🧅</p>
-      <p class="tomatoes">🍅</p>
-      <p class="lettuce">🥬</p>
       <p class="carrots">🥕</p>
+
+      <!-- Bottom row col1 with mini-grid -->
+      <div class="bottom-col1-4">
+        <p class="tomatoes">🍅</p>
+        <p class="lettuce">🥬</p>
+      </div>
     </section>
 
     <h2>Level 5</h2>
     <section id="level-5" class="garden">
-      <p class="peas">🫛</p>
-      <p class="onions">🧅</p>
-      <p class="tomatoes">🍅</p>
-      <p class="lettuce">🥬</p>
       <p class="carrots">🥕</p>
+      <div class="blank blank-1"></div>
+      <p class="onions">🧅</p>
+      <div class="blank blank-2"></div>
+      <p class="lettuce">🥬</p>
+
+      <p class="peas">🫛</p>
+
+      <p class="tomatoes">🍅</p>
+      <div class="blank blank-3"></div>
     </section>
 
     <h2>Level 6</h2>
