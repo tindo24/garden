@@ -25,6 +25,11 @@ body {
   background-color: wheat;
   text-align: center;
 }
+/* modify level by adding 2 columns grid */
+#level-1 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
 
 /* how to put the peas on top for level 2 */
 
